@@ -1,0 +1,25 @@
+dataset,text,wer_bin,calls,dept_acc
+hvb_single_test,whisper_base_en_zs,0–10%,153,0.8562
+hvb_single_test,whisper_base_en_zs,10–30%,25,0.68
+hvb_single_test,whisper_base_en_zs,over 30%,23,0.4783
+hvb_single_test,whisper_small_en_zs,0–10%,164,0.8415
+hvb_single_test,whisper_small_en_zs,10–30%,20,0.75
+hvb_single_test,whisper_small_en_zs,over 30%,17,0.5882
+hvb_single_test,whisper_small_en_prompt,0–10%,167,0.8443
+hvb_single_test,whisper_small_en_prompt,10–30%,18,0.7778
+hvb_single_test,whisper_small_en_prompt,over 30%,16,0.625
+hvb_single_test,whisper_small_en_ft,0–10%,171,0.8421
+hvb_single_test,whisper_small_en_ft,10–30%,17,0.6471
+hvb_single_test,whisper_small_en_ft,over 30%,13,0.6154
+hvb_first30_test,whisper_base_en_zs,0–10%,137,0.9927
+hvb_first30_test,whisper_base_en_zs,10–30%,44,0.9545
+hvb_first30_test,whisper_base_en_zs,over 30%,20,0.75
+hvb_first30_test,whisper_small_en_zs,0–10%,149,0.9933
+hvb_first30_test,whisper_small_en_zs,10–30%,39,0.9231
+hvb_first30_test,whisper_small_en_zs,over 30%,13,0.6923
+hvb_first30_test,whisper_small_en_prompt,0–10%,157,0.9936
+hvb_first30_test,whisper_small_en_prompt,10–30%,31,0.9677
+hvb_first30_test,whisper_small_en_prompt,over 30%,13,0.6923
+hvb_first30_test,whisper_small_en_ft,0–10%,161,0.9938
+hvb_first30_test,whisper_small_en_ft,10–30%,31,1.0
+hvb_first30_test,whisper_small_en_ft,over 30%,9,0.6667

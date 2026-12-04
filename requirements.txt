@@ -1,0 +1,15 @@
+torch
+transformers>=5.0
+datasets
+accelerate
+evaluate
+jiwer
+librosa
+soundfile
+numpy
+pandas
+pyarrow
+scikit-learn==1.6.1   # version used to save the TF-IDF model
+matplotlib
+tqdm
+gradio

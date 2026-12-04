@@ -1,0 +1,39 @@
+# Data and audio (download from the original sources instead)
+02_raw_data/
+03_processed/
+data/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.zip
+*.parquet
+
+# Trained models and checkpoints (too large for GitHub)
+06_models/
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.joblib
+
+# Raw transcripts and per-call predictions
+07_outputs/asr/
+07_outputs/preds/
+07_outputs/threshold_tuning/
+
+# Private: never commit these
+Peer_Review_*
+*.env
+.env
+
+# Python / notebooks / OS junk
+__pycache__/
+*.pyc
+*.bak
+.ipynb_checkpoints/
+.DS_Store
+09_demo/
+_template.ipynb

@@ -1,0 +1,100 @@
+source,intent,department
+banking77,Refund_not_showing_up,Transfers & Payments
+banking77,activate_my_card,Card Services
+banking77,age_limit,Account & Security
+banking77,apple_pay_or_google_pay,Card Services
+banking77,atm_support,"Cash, Top-ups & FX"
+banking77,automatic_top_up,"Cash, Top-ups & FX"
+banking77,balance_not_updated_after_bank_transfer,Transfers & Payments
+banking77,balance_not_updated_after_cheque_or_cash_deposit,"Cash, Top-ups & FX"
+banking77,beneficiary_not_allowed,Transfers & Payments
+banking77,cancel_transfer,Transfers & Payments
+banking77,card_about_to_expire,Card Services
+banking77,card_acceptance,Card Services
+banking77,card_arrival,Card Services
+banking77,card_delivery_estimate,Card Services
+banking77,card_linking,Card Services
+banking77,card_not_working,Card Services
+banking77,card_payment_fee_charged,Transfers & Payments
+banking77,card_payment_not_recognised,Transfers & Payments
+banking77,card_payment_wrong_exchange_rate,Transfers & Payments
+banking77,card_swallowed,Card Services
+banking77,cash_withdrawal_charge,"Cash, Top-ups & FX"
+banking77,cash_withdrawal_not_recognised,"Cash, Top-ups & FX"
+banking77,change_pin,Card Services
+banking77,compromised_card,Card Services
+banking77,contactless_not_working,Card Services
+banking77,country_support,Account & Security
+banking77,declined_card_payment,Transfers & Payments
+banking77,declined_cash_withdrawal,"Cash, Top-ups & FX"
+banking77,declined_transfer,Transfers & Payments
+banking77,direct_debit_payment_not_recognised,Transfers & Payments
+banking77,disposable_card_limits,Card Services
+banking77,edit_personal_details,Account & Security
+banking77,exchange_charge,"Cash, Top-ups & FX"
+banking77,exchange_rate,"Cash, Top-ups & FX"
+banking77,exchange_via_app,"Cash, Top-ups & FX"
+banking77,extra_charge_on_statement,Transfers & Payments
+banking77,failed_transfer,Transfers & Payments
+banking77,fiat_currency_support,"Cash, Top-ups & FX"
+banking77,get_disposable_virtual_card,Card Services
+banking77,get_physical_card,Card Services
+banking77,getting_spare_card,Card Services
+banking77,getting_virtual_card,Card Services
+banking77,lost_or_stolen_card,Card Services
+banking77,lost_or_stolen_phone,Account & Security
+banking77,order_physical_card,Card Services
+banking77,passcode_forgotten,Account & Security
+banking77,pending_card_payment,Transfers & Payments
+banking77,pending_cash_withdrawal,"Cash, Top-ups & FX"
+banking77,pending_top_up,"Cash, Top-ups & FX"
+banking77,pending_transfer,Transfers & Payments
+banking77,pin_blocked,Card Services
+banking77,receiving_money,Transfers & Payments
+banking77,request_refund,Transfers & Payments
+banking77,reverted_card_payment?,Transfers & Payments
+banking77,supported_cards_and_currencies,Card Services
+banking77,terminate_account,Account & Security
+banking77,top_up_by_bank_transfer_charge,"Cash, Top-ups & FX"
+banking77,top_up_by_card_charge,"Cash, Top-ups & FX"
+banking77,top_up_by_cash_or_cheque,"Cash, Top-ups & FX"
+banking77,top_up_failed,"Cash, Top-ups & FX"
+banking77,top_up_limits,"Cash, Top-ups & FX"
+banking77,top_up_reverted,"Cash, Top-ups & FX"
+banking77,topping_up_by_card,"Cash, Top-ups & FX"
+banking77,transaction_charged_twice,Transfers & Payments
+banking77,transfer_fee_charged,Transfers & Payments
+banking77,transfer_into_account,Transfers & Payments
+banking77,transfer_not_received_by_recipient,Transfers & Payments
+banking77,transfer_timing,Transfers & Payments
+banking77,unable_to_verify_identity,Account & Security
+banking77,verify_my_identity,Account & Security
+banking77,verify_source_of_funds,Account & Security
+banking77,verify_top_up,"Cash, Top-ups & FX"
+banking77,virtual_card_not_working,Card Services
+banking77,visa_or_mastercard,Card Services
+banking77,why_verify_identity,Account & Security
+banking77,wrong_amount_of_cash_received,"Cash, Top-ups & FX"
+banking77,wrong_exchange_rate_for_cash_withdrawal,"Cash, Top-ups & FX"
+hvb,check balance,Account & Security
+hvb,get branch hours,General & Branch
+hvb,order checks,Account & Security
+hvb,pay bill,Transfers & Payments
+hvb,replace card,Card Services
+hvb,reset password,Account & Security
+hvb,schedule appointment,General & Branch
+hvb,transfer money,Transfers & Payments
+minds14,abroad,Card Services
+minds14,address,Account & Security
+minds14,app_error,General & Branch
+minds14,atm_limit,"Cash, Top-ups & FX"
+minds14,balance,Account & Security
+minds14,business_loan,General & Branch
+minds14,card_issues,Card Services
+minds14,cash_deposit,"Cash, Top-ups & FX"
+minds14,direct_debit,Transfers & Payments
+minds14,freeze,Account & Security
+minds14,high_value_payment,Transfers & Payments
+minds14,joint_account,Account & Security
+minds14,latest_transactions,Account & Security
+minds14,pay_bill,Transfers & Payments

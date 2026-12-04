@@ -1,0 +1,3 @@
+experiment,condition,classifier,dataset,threshold,n_test,n_auto,n_human,auto_routing_coverage,auto_routing_accuracy,auto_correct,auto_errors,overall_dept_accuracy_before_fallback,coverage_ci_low,coverage_ci_high,accuracy_ci_low,accuracy_ci_high
+E7,Whisper Small Fine-tuned,distilbert_aug,hvb_test,0.8,202,129,73,0.6386138613861386,1.0,129,0,0.8118811881188119,0.5792079207920792,0.7079207920792079,0.9710823800431216,1.0
+E7,Whisper Small Zero-shot,distilbert_aug,hvb_test,0.8,202,56,146,0.27722772277227725,1.0,56,0,0.7425742574257426,0.22277227722772278,0.33675742574257417,0.9358060632812366,1.0

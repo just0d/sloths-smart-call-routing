@@ -1,0 +1,12 @@
+{
+  "threshold": 0.8,
+  "clean": true,
+  "asr": "whisper_small_en_ft",
+  "classifier": "distilbert_aug",
+  "validation_calls": 134,
+  "auto_routed": 95,
+  "correct_auto_routed": 95,
+  "accuracy_ci_low": 0.9611351464605271,
+  "accuracy_ci_high": 1.0,
+  "selection_note": "Highest coverage with zero observed errors among tested thresholds"
+}

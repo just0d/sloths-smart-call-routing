@@ -1,0 +1,9 @@
+experiment,dataset,input,n,dept_accuracy,dept_macro_f1,dept_ci_low,dept_ci_high,prediction_filename
+E1,BANKING77,Gold,3080,0.9724025974025974,0.9736024144750928,0.9665584415584415,0.9782467532467533,distilbert_b77__gold__b77_test.csv
+E2,HVB,Gold,202,0.4257425742574257,0.3155762594893029,0.3564356435643564,0.4900990099009901,distilbert_b77__gold__hvb_test.csv
+E3,HVB,Whisper Small Zero-shot,202,0.4455445544554455,0.32810180676044,0.3712871287128713,0.5148514851485149,distilbert_b77__whisper_small_en_zs__hvb_test.csv
+E4,HVB,Whisper Small Fine-tuned,202,0.4059405940594059,0.3077070164348925,0.3316831683168317,0.47029702970297027,distilbert_b77__whisper_small_en_ft__hvb_test.csv
+E5,MInDS English,Gold,1809,0.4770591487009397,0.4184306996285213,0.45052515201768933,0.49917081260364843,distilbert_b77__gold__minds_en.csv
+E5,MInDS English,Whisper Small Zero-shot,1809,0.4820342730790492,0.4267237126243733,0.456592039800995,0.5041459369817579,distilbert_b77__whisper_small_en_zs__minds_en.csv
+E5,MInDS English,Whisper Base Zero-shot,1809,0.4787175234936429,0.4246683290995549,0.45438087341072414,0.5013819789939193,distilbert_b77__whisper_base_en_zs__minds_en.csv
+E5,MInDS English,Whisper Small Fine-tuned,1809,0.4847982310668878,0.4297470361660068,0.45992260917634054,0.5063571033720288,distilbert_b77__whisper_small_en_ft__minds_en.csv

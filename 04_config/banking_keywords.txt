@@ -1,0 +1,43 @@
+account
+balance
+checking
+savings
+statement
+transaction
+joint account
+account number
+routing number
+address
+transfer
+payment
+bill
+deposit
+withdrawal
+direct debit
+wire
+refund
+fee
+card
+debit card
+credit card
+pin
+password
+reset
+replace
+lost
+stolen
+fraud
+freeze
+atm
+cash
+limit
+app
+online banking
+branch
+hours
+appointment
+schedule
+order
+checks
+loan
+interest
